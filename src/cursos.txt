@@ -1,1 +1,2 @@
 cursos.txt
+cursos: desenvolvimento de sistemas, analise de sistemas, ciencia da computacao
