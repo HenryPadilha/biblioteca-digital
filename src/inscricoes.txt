@@ -1,1 +1,2 @@
 inscricoes.txt
+aluno: henry   |    curso: desenvolvimento de sistemas  
